@@ -16,4 +16,4 @@ Users can see the real-time status of there bought stocks. TradeByte shows the p
 User will receive emails regarding there transactions wheater the buy or sell the stocks
 
 ### Referral System:
-Users will get **$100** on successful registration of there referred user. **so keep referring TradeByte app to get instant $100 on your TradeByte account✌️**. 
+Users will get **$100** on successful registration of there referred user. **so keep referring TradeByte app to get instant $100 on your TradeByte account**. 
