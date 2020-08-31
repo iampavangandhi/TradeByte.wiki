@@ -6,6 +6,7 @@
       <th width="200" ><h2><a href="https://github.com/iampavangandhi/TradeByte/wiki/About">About</a></h2></th>
       <th width="200" ><h2><a href="https://github.com/iampavangandhi/TradeByte/wiki/Features">Features</a></h2></th>
       <th width="200" ><h2><a href="https://github.com/iampavangandhi/TradeByte/wiki/Packages">Packages</a></h2></th>
+      <th width="200" ><h2><a href="https://github.com/iampavangandhi/TradeByte/wiki/Team-TradeByte">Team</a></h2></th>
     </tr>
   </thead>
 </table>
