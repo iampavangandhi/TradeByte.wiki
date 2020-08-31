@@ -1,4 +1,4 @@
-# Welcome to the ![logo](https://github.com/iampavangandhi/TradeByte/blob/master/public/images/TradeByte-Favicon.png) TradeByte wiki!
+# Welcome to the ![logo](https://github.com/iampavangandhi/TradeByte/blob/2a36514d17c85242796124208b915a94ee17fa27/public/images/TradeByte-Small.png) TradeByte wiki!
 
 <table>
     <tr>
