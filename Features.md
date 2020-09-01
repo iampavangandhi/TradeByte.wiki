@@ -1,5 +1,3 @@
-## Features
-
 ### 1. Multi-Way Login:
 Users can either use secure google login or use his email id and password.
 
