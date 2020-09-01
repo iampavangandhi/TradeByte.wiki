@@ -1,4 +1,4 @@
-- [Alphavantage](https://www.npmjs.com/package/alphavantage): It's a Time Series Stock API provide real-time fundamental data. In Free version, it provide 5 request in a minute.
+- [Alphavantage](https://www.npmjs.com/package/alphavantage): It's a Time Series Stock API provide real-time fundamental data.
 
 - [Autoprefixer](https://www.npmjs.com/package/autoprefixer): [PostCSS](https://github.com/postcss/postcss) plugin to parse CSS and add vendor prefixes to CSS rules.
 
